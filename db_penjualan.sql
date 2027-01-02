@@ -15,21 +15,11 @@
 /*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
 
 
--- Dumping database structure for db_campus
-CREATE DATABASE IF NOT EXISTS `db_campus` /*!40100 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci */ /*!80016 DEFAULT ENCRYPTION='N' */;
-USE `db_campus`;
+-- Dumping database structure for db_penjualan
+CREATE DATABASE IF NOT EXISTS `db_penjualan` /*!40100 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci */ /*!80016 DEFAULT ENCRYPTION='N' */;
+USE `db_penjualan`;
 
--- Dumping structure for table db_campus.mahasiswa
-CREATE TABLE IF NOT EXISTS `mahasiswa` (
-  `nim` varchar(50) NOT NULL,
-  `nama` varchar(100) NOT NULL,
-  `prodi` varchar(100) NOT NULL,
-  PRIMARY KEY (`nim`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
-
--- Dumping data for table db_campus.mahasiswa: ~0 rows (approximately)
-
--- Dumping structure for table db_campus.penjualan
+-- Dumping structure for table db_penjualan.penjualan
 CREATE TABLE IF NOT EXISTS `penjualan` (
   `kode_transaksi` varchar(15) NOT NULL,
   `nama_pembeli` varchar(100) NOT NULL,
@@ -40,7 +30,7 @@ CREATE TABLE IF NOT EXISTS `penjualan` (
   PRIMARY KEY (`kode_transaksi`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
--- Dumping data for table db_campus.penjualan: ~0 rows (approximately)
+-- Dumping data for table db_penjualan.penjualan: ~0 rows (approximately)
 INSERT INTO `penjualan` (`kode_transaksi`, `nama_pembeli`, `varian`, `paket`, `jumlah`, `total_harga`) VALUES
 	('101', 'Zia', 'Beef Cheese Burger', 'Paket Puas (10 pcs)', 10, 300000);
 
